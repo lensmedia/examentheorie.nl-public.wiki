@@ -1,4 +1,4 @@
-# Menu
+# Sidebar
 Introduction:
 * [Home][home]
 
