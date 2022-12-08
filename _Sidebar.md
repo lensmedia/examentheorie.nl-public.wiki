@@ -19,6 +19,6 @@ Introduction:
 
 [api_reference]: https://github.com/lensmedia/examentheorie.nl-public/wiki
 
-[access_code_generate]: https://github.com/lensmedia/examentheorie.nl-public/wiki
+[access_code_generate]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Generate
 [access_code_info]: https://github.com/lensmedia/examentheorie.nl-public/wiki
 [access_code_results]: https://github.com/lensmedia/examentheorie.nl-public/wiki
