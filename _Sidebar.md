@@ -8,6 +8,7 @@ Introduction:
 Api reference:
 * Access Code
     * [Generate][access_code_generate]
+    * [Time Frame][access_code_time_frame]
     * [Info][access_code_info]
     * [Results][access_code_results]
 
@@ -18,5 +19,6 @@ Api reference:
 [home]: https://github.com/lensmedia/examentheorie.nl-public/wiki
 
 [access_code_generate]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Generate
+[access_code_time_frame]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Time-Frame
 [access_code_info]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Info
 [access_code_results]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Results
