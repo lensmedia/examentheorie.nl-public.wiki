@@ -11,6 +11,8 @@ Api reference:
     * [Time Frame][access_code_time_frame]
     * [Info][access_code_info]
     * [Results][access_code_results]
+* Courses
+    * [List][courses_list]
 
 ***
 
@@ -22,3 +24,4 @@ Api reference:
 [access_code_time_frame]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Time-Frame
 [access_code_info]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Info
 [access_code_results]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Access-Code-Results
+[courses_list]: https://github.com/lensmedia/examentheorie.nl-public/wiki/Courses-List
