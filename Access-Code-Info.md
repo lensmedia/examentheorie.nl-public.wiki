@@ -21,8 +21,8 @@ Example:
 Return example:
 ```json
 {
-    "id": "01GKP2S99ABEZDSJGZT3ZZH3SY",
-    "created_at": "2022-12-07T10:40:59+00:00",
+    "id": "01GMDGSD9DK3C7BM53V6R347N3",
+    "created_at": "2022-12-16T13:08:15+00:00",
     "course": {
         "title": "Theoriecursus Personenauto",
         "label": "B",
@@ -31,8 +31,13 @@ Return example:
             "label": "Nederlands"
         }
     },
-    "code": "1Bt6BAi1CybNpYtzSMbBuX",
-    "access_ends_at": "2023-01-08T13:23:50+00:00"
+    "code": "1BtPQgJ714HMT5ZXrSLQ8i",
+    "time_frames": [
+        {
+            "started_at": "2022-12-16T13:00:00+00:00",
+            "ended_at": "2022-12-20T17:00:00+00:00"
+        }
+    ]
 }
 ```
 
