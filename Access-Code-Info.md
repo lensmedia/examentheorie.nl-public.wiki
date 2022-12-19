@@ -37,7 +37,8 @@ Return example:
             "started_at": "2022-12-16T13:00:00+00:00",
             "ended_at": "2022-12-20T17:00:00+00:00"
         }
-    ]
+    ],
+    "disabled": false
 }
 ```
 
