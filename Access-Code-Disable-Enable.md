@@ -2,6 +2,8 @@ Access codes can be disabled or enabled using the following routes.
 
 When the url with `test` is used, nothing is saved. When the url with `v1` is used, enable/disable is saved.
 
+CURRENT ACCESS CODE: `1BtPQgJ714HMT5ZXrSLQ8i`
+
 Below are the keys with example values used in the url:
 | Key | Value |
 | :--- |:---|
