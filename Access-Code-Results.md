@@ -3,8 +3,6 @@ Access code results can be gathered using the following routes.
 Right now there is no difference between the 2 routes, but in a later stage the `test` route will use some dummy data and route `v1` uses live data. 
 Currently both routes use live data.
 
-CURRENT ACCESS CODE: `1BtPQgJ714HMT5ZXrSLQ8i`
-
 Below are the keys/values used in the url:
 | Key | Value |
 | :--- |:---|
